@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18234a"/>
+      <stop offset="1" stop-color="#4a4f86"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.9">
+      <stop offset="0" stop-color="#fff3b0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.85">
+    <circle cx="80" cy="60" r="2"/><circle cx="210" cy="110" r="1.6"/><circle cx="340" cy="45" r="2.2"/>
+    <circle cx="470" cy="95" r="1.5"/><circle cx="620" cy="40" r="2"/><circle cx="760" cy="120" r="1.7"/>
+    <circle cx="860" cy="55" r="2.3"/><circle cx="1150" cy="140" r="1.6"/><circle cx="560" cy="150" r="1.4"/>
+    <circle cx="140" cy="170" r="1.3"/><circle cx="700" cy="80" r="1.2"/>
+  </g>
+  <!-- crescent moon -->
+  <mask id="moonmask">
+    <rect width="1200" height="630" fill="#fff"/>
+    <circle cx="1062" cy="80" r="44" fill="#000"/>
+  </mask>
+  <circle cx="1040" cy="95" r="48" fill="#fbe9a6" mask="url(#moonmask)"/>
+
+  <!-- dream cloud edges -->
+  <g fill="#ffffff" opacity="0.12">
+    <circle cx="0" cy="0" r="120"/><circle cx="120" cy="-20" r="90"/><circle cx="1200" cy="630" r="130"/>
+    <circle cx="1080" cy="660" r="90"/><circle cx="0" cy="630" r="100"/>
+  </g>
+
+  <!-- ground -->
+  <rect y="470" width="1200" height="160" fill="#3a3d48"/>
+  <rect y="470" width="1200" height="8" fill="#555a68"/>
+  <g fill="#e9e9e9" opacity="0.7">
+    <rect x="120" y="560" width="90" height="8" rx="3"/><rect x="320" y="560" width="90" height="8" rx="3"/>
+    <rect x="520" y="560" width="90" height="8" rx="3"/><rect x="720" y="560" width="90" height="8" rx="3"/>
+    <rect x="920" y="560" width="90" height="8" rx="3"/>
+  </g>
+
+  <!-- station building -->
+  <rect x="40" y="300" width="200" height="170" fill="#d9d4c7"/>
+  <rect x="40" y="290" width="200" height="16" fill="#b9b2a2"/>
+  <rect x="62" y="330" width="70" height="60" fill="#ffe08a"/>
+  <rect x="148" y="330" width="70" height="60" fill="#ffe08a"/>
+  <rect x="148" y="400" width="44" height="70" fill="#8a7e68"/>
+
+  <!-- canopy light glow -->
+  <polygon points="200,215 640,215 700,470 140,470" fill="url(#glow)"/>
+
+  <!-- canopy -->
+  <rect x="170" y="165" width="500" height="52" rx="4" fill="#f4f4f2"/>
+  <rect x="170" y="196" width="500" height="12" fill="#d8443c"/>
+  <rect x="170" y="208" width="500" height="9" fill="#2f6fb5"/>
+  <g fill="#fff7c9">
+    <rect x="230" y="217" width="60" height="5" rx="2"/><rect x="390" y="217" width="60" height="5" rx="2"/>
+    <rect x="550" y="217" width="60" height="5" rx="2"/>
+  </g>
+  <!-- pillars -->
+  <rect x="215" y="217" width="18" height="253" fill="#c9c9c9"/>
+  <rect x="607" y="217" width="18" height="253" fill="#c9c9c9"/>
+
+  <!-- island -->
+  <rect x="290" y="455" width="260" height="15" rx="4" fill="#9a9a9a"/>
+
+  <!-- pumps -->
+  <g>
+    <rect x="315" y="350" width="70" height="105" rx="8" fill="#ececec"/>
+    <rect x="315" y="350" width="70" height="22" rx="8" fill="#d8443c"/>
+    <rect x="327" y="382" width="46" height="26" rx="3" fill="#2c3550"/>
+    <rect x="333" y="389" width="34" height="5" fill="#7fe0a8"/>
+    <path d="M385 400 q24 6 22 40" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+    <rect x="401" y="436" width="12" height="18" rx="3" fill="#333"/>
+
+    <rect x="455" y="350" width="70" height="105" rx="8" fill="#ececec"/>
+    <rect x="455" y="350" width="70" height="22" rx="8" fill="#2f6fb5"/>
+    <rect x="467" y="382" width="46" height="26" rx="3" fill="#2c3550"/>
+    <rect x="473" y="389" width="34" height="5" fill="#7fe0a8"/>
+    <path d="M455 400 q-24 6 -22 40" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+    <rect x="427" y="436" width="12" height="18" rx="3" fill="#333"/>
+  </g>
+
+  <!-- attendant guiding cars -->
+  <g>
+    <rect x="560" y="410" width="12" height="52" rx="5" fill="#2c3550"/>
+    <rect x="576" y="410" width="12" height="52" rx="5" fill="#2c3550"/>
+    <rect x="554" y="358" width="40" height="58" rx="12" fill="#2f6fb5"/>
+    <rect x="566" y="358" width="16" height="58" fill="#f2c94c" opacity="0.9"/>
+    <path d="M592 368 l30 -30" stroke="#2f6fb5" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="624" cy="336" r="7" fill="#f2d1b3"/>
+    <path d="M556 372 l-14 34" stroke="#2f6fb5" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="574" cy="338" r="17" fill="#f2d1b3"/>
+    <path d="M556 334 a18 14 0 0 1 36 0 z" fill="#d8443c"/>
+    <rect x="586" y="329" width="16" height="5" rx="2" fill="#d8443c"/>
+  </g>
+
+  <!-- flatbed tow truck -->
+  <g>
+    <!-- shadow -->
+    <ellipse cx="925" cy="503" rx="235" ry="12" fill="#000" opacity="0.25"/>
+    <!-- chassis -->
+    <rect x="700" y="430" width="430" height="34" rx="6" fill="#40434d"/>
+    <!-- bed -->
+    <rect x="690" y="404" width="320" height="28" rx="4" fill="#cfd3d8"/>
+    <rect x="690" y="404" width="320" height="7" fill="#e9ecef"/>
+    <g fill="#9aa1aa">
+      <rect x="720" y="414" width="30" height="5" rx="2"/><rect x="790" y="414" width="30" height="5" rx="2"/>
+      <rect x="860" y="414" width="30" height="5" rx="2"/><rect x="930" y="414" width="30" height="5" rx="2"/>
+    </g>
+    <!-- headboard -->
+    <rect x="1000" y="345" width="14" height="62" fill="#9aa1aa"/>
+    <!-- cab -->
+    <path d="M1018 330 h70 q30 0 40 34 l12 40 v58 h-122 z" fill="#f2f2f0"/>
+    <path d="M1030 342 h52 q18 0 26 26 l6 22 h-84 z" fill="#8ec5e8"/>
+    <rect x="1018" y="405" width="122" height="8" fill="#e0a12a"/>
+    <rect x="1128" y="418" width="16" height="12" rx="3" fill="#fff3b0"/>
+    <rect x="1040" y="312" width="44" height="16" rx="5" fill="#e0a12a"/>
+    <!-- wheels -->
+    <g>
+      <circle cx="770" cy="468" r="32" fill="#22242a"/><circle cx="770" cy="468" r="13" fill="#9aa1aa"/>
+      <circle cx="845" cy="468" r="32" fill="#22242a"/><circle cx="845" cy="468" r="13" fill="#9aa1aa"/>
+      <circle cx="1080" cy="468" r="32" fill="#22242a"/><circle cx="1080" cy="468" r="13" fill="#9aa1aa"/>
+    </g>
+
+    <!-- someone living on the bed: tent, futon, lantern, laundry -->
+    <circle cx="905" cy="365" r="70" fill="url(#lamp)"/>
+    <path d="M760 404 l55 -78 l55 78 z" fill="#5b8c5a"/>
+    <path d="M815 326 l0 78" stroke="#3f6a3f" stroke-width="3"/>
+    <path d="M800 404 l15 -40 l15 40 z" fill="#2e4a2e"/>
+    <rect x="880" y="388" width="90" height="16" rx="7" fill="#e88aa0"/>
+    <rect x="880" y="384" width="26" height="12" rx="5" fill="#ffffff"/>
+    <rect x="899" y="352" width="14" height="22" rx="4" fill="#ffd27a"/>
+    <rect x="901" y="346" width="10" height="6" rx="2" fill="#555"/>
+    <path d="M935 340 l60 0" stroke="#ddd" stroke-width="2"/>
+    <rect x="945" y="341" width="14" height="20" fill="#f2c94c"/>
+    <rect x="968" y="341" width="16" height="16" fill="#8ec5e8"/>
+    <rect x="935" y="338" width="4" height="66" fill="#9aa1aa"/>
+    <rect x="993" y="338" width="4" height="66" fill="#9aa1aa"/>
+  </g>
+
+  <!-- Zzz -->
+  <g fill="#ffffff" font-family="Noto Sans CJK JP, sans-serif" font-weight="bold" opacity="0.9">
+    <text x="842" y="300" font-size="30">Z</text>
+    <text x="870" y="270" font-size="38">Z</text>
+    <text x="905" y="232" font-size="48">Z</text>
+  </g>
+</svg>
