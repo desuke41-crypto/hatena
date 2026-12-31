@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2b5a"/>
+      <stop offset="0.6" stop-color="#e98a5d"/>
+      <stop offset="1" stop-color="#f7c873"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffbe0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#sky)"/>
+
+  <!-- distant hills -->
+  <path d="M0 400 Q200 330 400 380 T800 360 T1200 390 V630 H0 Z" fill="#6a4f6e" opacity="0.7"/>
+  <path d="M0 450 Q250 390 520 440 T1200 430 V630 H0 Z" fill="#3e3557"/>
+
+  <!-- branching roads -->
+  <g fill="#e9d9b8">
+    <path d="M560 630 L640 630 L612 480 L590 480 Z"/>
+    <path d="M590 482 L612 482 L380 405 L370 410 Z"/>
+    <path d="M590 482 L612 482 L605 395 L597 395 Z"/>
+    <path d="M590 482 L612 482 L840 400 L828 396 Z"/>
+  </g>
+
+  <!-- traveler -->
+  <g transform="translate(600 540)">
+    <circle cx="0" cy="-46" r="11" fill="#2a2140"/>
+    <path d="M-12 -34 L12 -34 L9 0 L-9 0 Z" fill="#2a2140"/>
+    <rect x="-20" y="-32" width="10" height="20" rx="3" fill="#c0563a"/>
+    <path d="M-8 0 L-10 22 M8 0 L10 22" stroke="#2a2140" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- coincidence sparks -->
+  <g>
+    <circle cx="360" cy="300" r="40" fill="url(#spark)"/>
+    <circle cx="600" cy="250" r="52" fill="url(#spark)"/>
+    <circle cx="860" cy="290" r="44" fill="url(#spark)"/>
+    <circle cx="250" cy="180" r="24" fill="url(#spark)"/>
+    <circle cx="480" cy="140" r="20" fill="url(#spark)"/>
+    <circle cx="740" cy="160" r="26" fill="url(#spark)"/>
+    <circle cx="980" cy="200" r="22" fill="url(#spark)"/>
+    <circle cx="1080" cy="110" r="16" fill="url(#spark)"/>
+    <circle cx="120" cy="120" r="14" fill="url(#spark)"/>
+  </g>
+  <g fill="#fffbe0">
+    <circle cx="360" cy="300" r="6"/><circle cx="600" cy="250" r="8"/><circle cx="860" cy="290" r="7"/>
+    <circle cx="250" cy="180" r="4"/><circle cx="480" cy="140" r="3.5"/><circle cx="740" cy="160" r="4.5"/>
+    <circle cx="980" cy="200" r="4"/><circle cx="1080" cy="110" r="3"/><circle cx="120" cy="120" r="2.5"/>
+  </g>
+</svg>
