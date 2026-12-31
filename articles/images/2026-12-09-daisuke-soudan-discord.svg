@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e4d6e"/><stop offset="1" stop-color="#1b7aa6"/></linearGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8fbf"/><stop offset="1" stop-color="#13648d"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#sky)"/>
+<path d="M0 470 Q200 410 380 445 T760 430 T1200 450 V630 H0Z" fill="#0b3d57" opacity=".7"/>
+<rect y="500" width="1200" height="130" fill="url(#lake)"/>
+<g stroke="#ffffff" stroke-opacity=".25" stroke-width="3"><line x1="80" y1="540" x2="200" y2="540"/><line x1="900" y1="560" x2="1060" y2="560"/><line x1="460" y1="590" x2="560" y2="590"/></g>
+<!-- laptop -->
+<g transform="translate(700,180)">
+<ellipse cx="200" cy="330" rx="240" ry="16" fill="#062b3e" opacity=".5"/>
+<rect x="40" y="0" width="320" height="210" rx="14" fill="#1d2a33"/>
+<rect x="56" y="16" width="288" height="178" rx="6" fill="#f3f6f8"/>
+<rect x="72" y="34" width="150" height="14" rx="7" fill="#e0782f"/>
+<g fill="#b9c7d0"><rect x="72" y="62" width="250" height="10" rx="5"/><rect x="72" y="82" width="220" height="10" rx="5"/><rect x="72" y="102" width="240" height="10" rx="5"/><rect x="72" y="122" width="180" height="10" rx="5"/><rect x="72" y="142" width="230" height="10" rx="5"/></g>
+<path d="M0 214 H400 L380 240 H20Z" fill="#c9d3d9"/><rect x="0" y="210" width="400" height="8" rx="4" fill="#e6ecef"/>
+</g>
+<!-- link -->
+<path d="M400 300 C520 220 600 380 740 290" fill="none" stroke="#ffd2a8" stroke-width="6" stroke-dasharray="4 16" stroke-linecap="round"/>
+<circle cx="740" cy="290" r="10" fill="#e0782f"/><circle cx="400" cy="300" r="10" fill="#e0782f"/>
+<!-- phone -->
+<g transform="translate(150,70)">
+<rect x="10" y="14" width="250" height="470" rx="36" fill="#062b3e" opacity=".45"/>
+<rect x="0" y="0" width="250" height="470" rx="36" fill="#10161b"/>
+<rect x="12" y="12" width="226" height="446" rx="26" fill="#f6f7f9"/>
+<circle cx="44" cy="52" r="16" fill="#3fa66b"/><rect x="70" y="44" width="110" height="16" rx="8" fill="#1d2328"/>
+<line x1="12" y1="84" x2="238" y2="84" stroke="#e3e6ea" stroke-width="2"/>
+<circle cx="42" cy="118" r="14" fill="#7b8794"/><rect x="64" y="104" width="140" height="30" rx="15" fill="#dfe5ea"/>
+<circle cx="42" cy="178" r="14" fill="#3fa66b"/>
+<rect x="64" y="162" width="160" height="150" rx="16" fill="#ffffff" stroke="#e3e6ea" stroke-width="2"/>
+<g fill="#9fb0bb"><rect x="78" y="180" width="130" height="10" rx="5"/><rect x="78" y="200" width="120" height="10" rx="5"/><rect x="78" y="220" width="132" height="10" rx="5"/><rect x="78" y="240" width="100" height="10" rx="5"/><rect x="78" y="260" width="125" height="10" rx="5"/><rect x="78" y="280" width="80" height="10" rx="5"/></g>
+<circle cx="42" cy="350" r="14" fill="#7b8794"/><rect x="64" y="336" width="110" height="30" rx="15" fill="#dfe5ea"/>
+<text x="119" y="357" font-family="sans-serif" font-size="18" font-weight="700" fill="#1d2328" text-anchor="middle">?!</text>
+<rect x="26" y="408" width="198" height="34" rx="17" fill="#e9ecef"/>
+</g>
+<!-- steam (sauna/onsen nod) -->
+<g fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round">
+<path d="M560 140 q-14 -20 0 -40 t0 -40"/><path d="M600 150 q-14 -20 0 -40 t0 -40"/><path d="M640 140 q-14 -20 0 -40 t0 -40"/>
+</g>
+</svg>

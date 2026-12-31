@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>だいすけに相談 使い方</title>
+<meta name="claude:search" content="Discordで動くAI相談ボット「だいすけに相談」の使い方ガイド。サーバーへの入り方、DMやメンションでの質問のしかた、聞けることの例、返事が来ないときの対処と注意点を、スマホのチャット画面の見本つきで説明する一枚のページ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, friendly: a note from a friend
+   IDEA a lakeside onsen guide card: calm lake blue, warm sauna-wood accent
+   PICTURE a phone showing a real conversation with the bot
+   COLOUR lake blue ground for the first band, white below, wood orange accent
+   TYPE Zen Maru Gothic + Noto Sans JP
+   LAYOUT laptop: title and steps left, phone right; phone: title, phone, steps */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1820);--ink:light-dark(#14232c,#e8f0f4);--sub:light-dark(#4b5d68,#a9bcc7);--lake:#0e4d6e;--lake2:#13648d;--wood:#e0782f;--panel:light-dark(#eef5f9,#132430);--line:light-dark(#d5e3ea,#24394a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;line-height:1.15;letter-spacing:-.01em;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.top{background:linear-gradient(180deg,var(--lake) 0%,var(--lake2) 100%);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.top h1{font-size:clamp(32px,5vw,50px);text-wrap:balance}
+.lead{font-size:17px;margin:14px 0 24px;color:#dcebf3;max-width:34em}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:rgba(255,255,255,.1);border-radius:14px;padding:14px 16px}
+.num{width:44px;height:44px;border-radius:50%;background:var(--wood);color:#fff;font:700 20px/44px "Zen Maru Gothic",sans-serif;text-align:center}
+.steps h3{font-size:19px;margin-top:2px}
+.steps p{margin:4px 0 0;color:#e3eff5;font-size:15px}
+.phone{justify-self:center;width:min(100%,340px);background:#10161b;border-radius:36px;padding:12px;box-shadow:0 18px 40px rgba(0,20,35,.45)}
+.screen{background:#f6f7f9;border-radius:26px;overflow:hidden;color:#1d2328}
+.bar{display:flex;align-items:center;gap:10px;padding:16px 16px 12px;border-bottom:1px solid #e3e6ea;font:700 16px "Zen Maru Gothic",sans-serif}
+.av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 14px "Zen Maru Gothic",sans-serif}
+.av.bot{background:#3fa66b}.av.me{background:#7b8794}
+.msgs{padding:14px 14px 6px;display:grid;gap:14px;font-size:14px;line-height:1.6}
+.m{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px}
+.who{font-weight:700;font-size:13px}
+.tag{display:inline-block;background:#5865f2;color:#fff;font-size:11px;border-radius:4px;padding:0 5px;margin-left:5px;vertical-align:1px}
+.reply{font-size:12px;color:#6b7680;margin-bottom:2px}
+.input{margin:6px 12px 14px;background:#e9ecef;border-radius:20px;padding:10px 14px;color:#6b7680;font-size:13px}
+.note{font-size:13px;color:#cfe2ec;text-align:center;margin-top:10px}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:18px}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+.how{display:grid;gap:14px}
+.how div{background:var(--panel);border-radius:14px;padding:16px 18px}
+.how h3{font-size:18px;margin-bottom:4px}
+.how p{margin:0;color:var(--sub)}
+code{background:light-dark(#fff,#0c1820);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px;overflow-wrap:anywhere}
+.warm{background:light-dark(#fff4ec,#22170f)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border-top:4px solid var(--wood);background:var(--bg);padding:16px 4px 0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{margin:0;color:var(--sub)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;min-height:28px}
+.faq summary:focus-visible{outline:3px solid var(--wood);outline-offset:4px;border-radius:4px}
+.faq p{margin:8px 0 0;color:var(--sub)}
+footer{background:var(--lake);color:#dcebf3;font-size:14px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero>.phone{order:2}.hero>.intro{order:1}.hero>.stepsbox{order:3}.ask{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:821px){.hero{grid-template-areas:"intro phone" "stepsbox phone"}.intro{grid-area:intro}.stepsbox{grid-area:stepsbox;align-self:start}.hero>.phone{grid-area:phone}}
+</style>
+</head>
+<body>
+
+<section class="band top">
+  <div class="wrap hero">
+    <div class="intro">
+      <h1>「だいすけに相談」の使い方</h1>
+      <p class="lead">Discordで、だいすけのブログや旅、サウナの話に答えてくれるAIの相談相手です。3ステップで使えます。</p>
+    </div>
+
+    <div class="phone" aria-label="チャット画面の見本">
+      <div class="screen">
+        <div class="bar"><span class="av bot">相</span>だいすけに相談</div>
+        <div class="msgs">
+          <div class="m"><span class="av me">あ</span><div><div class="who">あなた</div>猪苗代の大きさは！？</div></div>
+          <div class="m"><span class="av bot">相</span><div>
+            <div class="reply">↪ あなた：猪苗代の大きさは！？</div>
+            <div class="who">だいすけに相談<span class="tag">アプリ</span></div>
+            猪苗代湖は福島県でいちばん大きい湖で、面積は約103km²です。ブログに書いたホテルリステル猪苗代の露天風呂からも、この湖がよく見えました(笑)。
+          </div></div>
+        </div>
+        <div class="input">@だいすけに相談 へメッセージを送信</div>
+      </div>
+      <p class="note">実際のやりとりの見本</p>
+    </div>
+
+    <div class="stepsbox">
+      <ol class="steps">
+        <li><span class="num">1</span><div><h3>Discordを入れる</h3><p>App Store か Google Play で「Discord」を入れて、アカウントを作ります（無料）。</p></div></li>
+        <li><span class="num">2</span><div><h3>サーバーに入る</h3><p>だいすけから届いた招待リンクを開いて「参加」を押します。</p></div></li>
+        <li><span class="num">3</span><div><h3>話しかける</h3><p>「だいすけに相談」にDMするか、チャンネルで <code>@だいすけに相談</code> と書いてから質問します。</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap ask">
+    <div>
+      <h2>こんなことが聞けます</h2>
+      <ul class="chips">
+        <li>猪苗代湖のおすすめは？</li>
+        <li>最近どこに行った？</li>
+        <li>おすすめのサウナは？</li>
+        <li>福島のおいしいお店</li>
+        <li>ブログのあの記事のこと</li>
+        <li>ふつうの雑談もOK</li>
+      </ul>
+      <p style="color:var(--sub);margin-top:16px">だいすけのブログに書いた場所・お店・旅の話が得意です。</p>
+    </div>
+    <div class="how">
+      <div><h3>DMで聞く</h3><p>メンバー一覧で「だいすけに相談」をタップして、メッセージを送るだけ。ふたりきりで話せます。</p></div>
+      <div><h3>チャンネルで聞く</h3><p>メッセージの最初に <code>@だいすけに相談</code> を付けます。付けないと返事をしません。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band warm">
+  <div class="wrap">
+    <h2>使う前に知っておいてね</h2>
+    <div class="cards">
+      <div class="card"><h3>夜中は寝てるかも</h3><p>だいすけのパソコンで動かしているので、パソコンが止まっているときは返事がありません。時間をおいてまた聞いてね。</p></div>
+      <div class="card"><h3>AIなので間違えることも</h3><p>大事なこと（営業時間や料金など）は、お店の公式サイトでも確かめてください。</p></div>
+      <div class="card"><h3>やりとりはだいすけも見られます</h3><p>人に知られたくないことや、パスワード・住所などは書かないでください。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap faq">
+    <h2>困ったとき</h2>
+    <details><summary>返事が来ない</summary><p>だいすけのパソコンが止まっているかもしれません。しばらく待つか、だいすけにLINEで知らせてください。チャンネルで聞いた場合は、<code>@だいすけに相談</code> が付いているかも確かめてね。</p></details>
+    <details><summary>招待リンクが開けない</summary><p>リンクの期限が切れているかもしれません。だいすけに新しいリンクをもらってください。</p></details>
+    <details><summary>「だいすけに相談」が見つからない</summary><p>サーバーを開いて、右上（スマホは右にスワイプ）のメンバー一覧を見てください。「アプリ」の印が付いているのがボットです。</p></details>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap">わからないことは、だいすけに直接聞いてください。</div></footer>
+
+</body>
+</html>
