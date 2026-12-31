@@ -2,7 +2,7 @@
 
 ## やってほしいこと
 
-GitHubリポジトリ `desuke41-crypto/hatena` のブランチ `claude/blissful-hamilton-cqfzmz` を取得して（pull または clone）、下の記事をはてなブログ（desuke41.hateblo.jp）に**下書き**として保存してください。
+GitHubリポジトリ `desuke41-crypto/hatena` を最新にして（pull または clone）、下の記事をはてなブログ（desuke41.hateblo.jp）に**下書き**として保存してください。
 
 ## 使うファイル
 
